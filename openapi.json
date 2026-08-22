@@ -1,0 +1,41 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Env Drift Detect Autopilot zi9g36",
+    "version": "1.0.0",
+    "description": "CONTROLLED_LAUNCH_CANDIDATE: true"
+  },
+  "servers": [
+    {
+      "url": "https://hq.amberoneai.com"
+    }
+  ],
+  "paths": {
+    "/api/v1/factory/products/factory_cl_env_drift_detect_zi9g36_4": {
+      "get": {
+        "summary": "Env Drift Detect Autopilot zi9g36",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "401": {
+            "description": "unauthorized"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}
